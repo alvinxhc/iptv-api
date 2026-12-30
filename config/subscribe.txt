@@ -18,6 +18,9 @@ https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8
 # CCSH/IPTV live_lite（全自动聚合，实测 1249 可用）
 https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.m3u
 
+# akiralereal/iptv 精选（港澳/国际/苏州等，20 条，实测 16 可用）
+https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.

@@ -9,8 +9,6 @@ https://live.zhi35.com/iptv.m3u
 https://live.zbds.top/tv/iptv4.m3u
 # iptv-org 中国列表
 https://iptv-org.github.io/iptv/countries/cn.m3u
-# kimwang1978/collect-txt（大合集，2 万+ 条）
-https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.m3u
 # suxuang/myIPTV IPv4
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 # best-fan/iptv-sources（每日校验，378 条，实测 370 可用）

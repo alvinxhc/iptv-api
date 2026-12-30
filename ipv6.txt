@@ -1,0 +1,19 @@
+📡卫视频道,#genre#
+香港卫视,https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8
+宁夏卫视,http://go.kdsvip.top/ysp/nxws
+宁夏卫视,http://www.ikerobot.com:1234/738910535
+
+☘️广东频道,#genre#
+广东卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.56:8048
+广东卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.13:9422
+广东卫视,http://0000505.xyz:8888/rtp/239.76.245.189:1234
+广东卫视,http://go.kdsvip.top/ysp/gdws
+广州影视,http://r.jdshipin.com/sFw4S
+深圳卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.50:8020
+深圳卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.15:9430
+
+🌐国际与地方补充,#genre#
+CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+格尔木新闻综合,https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
